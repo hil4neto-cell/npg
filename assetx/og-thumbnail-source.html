@@ -49,22 +49,22 @@
         width: 100%;
         height: 100%;
         object-fit: cover;
-        filter: saturate(0.82) contrast(1.08);
+        filter: saturate(0.78) contrast(1.08);
       }
 
       .wash {
         position: absolute;
         inset: 0;
         background:
-          linear-gradient(90deg, rgba(17, 18, 23, 0.9) 0%, rgba(17, 18, 23, 0.7) 43%, rgba(17, 18, 23, 0.18) 72%),
-          linear-gradient(180deg, rgba(17, 18, 23, 0.2) 0%, rgba(17, 18, 23, 0.18) 100%);
+          linear-gradient(90deg, rgba(17, 18, 23, 0.92) 0%, rgba(17, 18, 23, 0.76) 42%, rgba(17, 18, 23, 0.22) 74%),
+          linear-gradient(180deg, rgba(17, 18, 23, 0.1) 0%, rgba(17, 18, 23, 0.36) 100%);
       }
 
       .brand {
         position: absolute;
-        top: 76px;
+        top: 70px;
         left: 76px;
-        width: 315px;
+        width: 260px;
       }
 
       .brand img {
@@ -76,7 +76,7 @@
       .descriptor {
         margin-top: 8px;
         color: rgba(255, 255, 255, 0.8);
-        font-size: 18px;
+        font-size: 15px;
         font-weight: 700;
         letter-spacing: 0;
       }
@@ -84,44 +84,71 @@
       .copy {
         position: absolute;
         left: 76px;
-        bottom: 72px;
-        max-width: 560px;
+        bottom: 60px;
+        max-width: 700px;
       }
 
       .kicker {
-        margin-bottom: 16px;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 22px;
         color: #fb0007;
-        font-size: 32px;
+        font-size: 23px;
         font-weight: 700;
         line-height: 1;
         text-transform: uppercase;
+      }
+
+      .kicker::before {
+        width: 72px;
+        height: 5px;
+        content: "";
+        background: #fb0007;
       }
 
       h1 {
         margin: 0;
         color: #ffffff;
         font-family: "IBM Plex Sans Condensed", "IBM Plex Sans", Arial, sans-serif;
-        font-size: 112px;
+        font-size: 86px;
         font-weight: 700;
-        line-height: 0.84;
+        line-height: 0.9;
         letter-spacing: 0;
         text-transform: uppercase;
       }
 
+      h1 span {
+        display: block;
+        white-space: nowrap;
+      }
+
       .rule {
-        width: 180px;
-        height: 7px;
-        margin: 32px 0 22px;
-        background: #fb0007;
+        width: 100%;
+        height: 1px;
+        margin: 30px 0 20px;
+        background: rgba(255, 255, 255, 0.22);
       }
 
       p {
-        max-width: 520px;
+        max-width: 580px;
         margin: 0;
         color: rgba(255, 255, 255, 0.86);
         font-size: 27px;
         font-weight: 400;
         line-height: 1.25;
+      }
+
+      .region {
+        display: inline-flex;
+        align-items: center;
+        margin-top: 22px;
+        padding: 10px 14px;
+        color: #ffffff;
+        border-left: 5px solid #fb0007;
+        background: rgba(255, 255, 255, 0.1);
+        font-size: 20px;
+        font-weight: 700;
       }
     </style>
   </head>
@@ -134,10 +161,11 @@
         <div class="descriptor">ENGENHARIA E CONSTRUÇÕES</div>
       </div>
       <section class="copy">
-        <div class="kicker">Conheça a</div>
-        <h1>NPG<br />Engenharia</h1>
+        <div class="kicker">Obras • Projetos • Reformas</div>
+        <h1><span>Engenharia</span><span>para empresas</span></h1>
         <div class="rule"></div>
-        <p>Projetos, obras e reformas com precisão técnica</p>
+        <p>Acompanhamento técnico do projeto à execução</p>
+        <div class="region">São Luís • MA, PA e PI</div>
       </section>
     </main>
   </body>
