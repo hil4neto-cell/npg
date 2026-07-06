@@ -1,0 +1,149 @@
+{
+  "name": "NPG Engenharia",
+  "tagline": "NPG Engenharia: empresa de engenharia no Maranhão, liderada pelo Engenheiro Natanael Gomes, que atende empresas, lojas, clientes industriais e pessoas físicas com projetos, reformas, execução de obras, regularização de imóveis e construções financiadas.",
+  "description": "NPG Engenharia: empresa de engenharia no Maranhão, liderada pelo Engenheiro Natanael Gomes, que atende empresas, lojas, clientes industriais e pessoas físicas com projetos, reformas, execução de obras, regularização de imóveis e construções financiadas. A marca deve transmitir confiança técnica, responsabilidade, organização e segurança para quem precisa tirar uma obra do papel ou conduzir uma demanda sem improviso. O tom é profissional, direto, sóbrio e humano, com autoridade técnica sem exagero comercial. O site deve valorizar obras reais, documentação, acompanhamento técnico, capacidade de execução e presença regional, evitando linguagem genérica de construtora de luxo. A mensagem central é: engenharia para quem precisa construir, reformar, executar, regularizar ou financiar uma obra com confiança.",
+  "sourceUrl": "designmd://npg-engenharia",
+  "logo": {
+    "primary": "assets/npg-logo-red.svg",
+    "alternates": [
+      "assets/npg-logo-red.png"
+    ],
+    "notes": "Logo oficial enviado pelo usuario. Usar a versao vetorial vermelha em #fb0007 como marca principal; PNG fica como fallback raster."
+  },
+  "colors": [
+    {
+      "role": "background",
+      "hex": "#ffffff",
+      "oklch": "oklch(100.0% 0.000 89.9)",
+      "name": "Branco",
+      "usage": "canvas principal, respiro e versao positiva do logo"
+    },
+    {
+      "role": "foreground",
+      "hex": "#111217",
+      "oklch": "oklch(18.3% 0.010 276.4)",
+      "name": "Grafite",
+      "usage": "texto, fundos de alto contraste e versoes negativas"
+    },
+    {
+      "role": "accent",
+      "hex": "#fb0007",
+      "oklch": "oklch(62.1% 0.254 28.8)",
+      "name": "Vermelho NPG",
+      "usage": "logo, chamadas primarias, foco e pontos de energia"
+    },
+    {
+      "role": "surface",
+      "hex": "#f7f8fa",
+      "oklch": "oklch(97.9% 0.003 264.5)",
+      "name": "Neve",
+      "usage": "cards, fundos secundarios e areas tecnicas"
+    },
+    {
+      "role": "muted",
+      "hex": "#19324a",
+      "oklch": "oklch(30.9% 0.054 249.0)",
+      "name": "Azul aco",
+      "usage": "apoios, tags tecnicas e detalhes institucionais"
+    },
+    {
+      "role": "border",
+      "hex": "#d9dee7",
+      "oklch": "oklch(89.9% 0.013 262.4)",
+      "name": "Prata frio",
+      "usage": "linhas, divisorias e molduras discretas"
+    }
+  ],
+  "typography": {
+    "display": {
+      "family": "IBM Plex Sans Condensed",
+      "fallbacks": [
+        "Montserrat",
+        "Inter Display",
+        "Inter",
+        "system-ui",
+        "-apple-system",
+        "Segoe UI",
+        "Helvetica Neue",
+        "Arial",
+        "sans-serif"
+      ],
+      "weights": [
+        700,
+        800
+      ],
+      "googleFontsUrl": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+    },
+    "body": {
+      "family": "IBM Plex Sans",
+      "fallbacks": [
+        "Inter",
+        "Roboto",
+        "Lato",
+        "system-ui",
+        "-apple-system",
+        "Segoe UI",
+        "Helvetica Neue",
+        "Arial",
+        "sans-serif"
+      ],
+      "weights": [
+        400,
+        500,
+        600,
+        700
+      ],
+      "googleFontsUrl": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+    }
+  },
+  "voice": {
+    "adjectives": [
+      "angular",
+      "limpo",
+      "tecnico",
+      "confiavel"
+    ],
+    "tone": "NPG Engenharia: empresa de engenharia no Maranhão, liderada pelo Engenheiro Natanael Gomes, que atende empresas, lojas, clientes industriais e pessoas físicas com projetos, reformas, execução de obras, regularização de imóveis e construções financiadas.",
+    "messagingPillars": [
+      "NPG Engenharia: empresa de engenharia no Maranhão, liderada pelo Engenheiro Natanael Gomes, que atende empresas, lojas, clientes industriais e pessoas físicas com projetos, reformas, execução de obras, regularização de imóveis e construções financiadas. A marca deve transmitir confiança técnica, responsabilidade, organização e segurança para quem precisa tirar uma obra do papel ou conduzir uma demanda sem improviso. O tom é profissional, direto, sóbrio e humano, com autoridade técnica sem exagero comercial. O site deve valorizar obras reais, documentação, acompanhamento técnico, capacidade de execução e presença regional, evitando linguagem genérica de construtora de luxo. A mensagem central é: engenharia para quem precisa construir, reformar, executar, regularizar ou financiar uma obra com confiança."
+    ],
+    "vocabulary": {
+      "use": [],
+      "avoid": []
+    }
+  },
+  "imagery": {
+    "style": "Angular, limpo, tecnico, institucional, alto contraste.",
+    "subjects": [
+      "obras reais",
+      "documentacao tecnica",
+      "fachadas",
+      "uniformes",
+      "frota",
+      "canteiros",
+      "placas",
+      "pecas digitais"
+    ],
+    "treatment": "Fundos brancos ou grafite, cortes diagonais, blocos bem definidos e vermelho como ponto de energia.",
+    "avoid": [
+      "fundos poluidos",
+      "sombra pesada",
+      "contorno no simbolo",
+      "gradientes no logo",
+      "excesso de vermelho no layout"
+    ],
+    "samples": []
+  },
+  "layout": {
+    "radius": "8px",
+    "borderWeight": "1px",
+    "spacing": "8px baseline grid",
+    "postureRules": [
+      "A base visual deve girar em torno de vermelho e branco: branco/neutros dominam a tela, grafite sustenta leitura e vermelho aparece como energia.",
+      "Use cerca de 60% branco/neutros, 25% grafite e 10% vermelho.",
+      "Preserve contraste, respiro e superficies limpas; nao encostar o logo nas bordas.",
+      "Preferir cortes diagonais, blocos geometricos e 1px de borda; cantos seguem 8px.",
+      "Component kit should cover: Button, Card, Form, Navigation."
+    ]
+  }
+}

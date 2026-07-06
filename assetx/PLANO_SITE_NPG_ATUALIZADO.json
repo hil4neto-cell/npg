@@ -1,0 +1,559 @@
+{
+  "projeto": {
+    "cliente": "NPG Engenharia & Construções",
+    "objetivo_do_site": "Atrair empresas e clientes corporativos que precisam de engenharia, obras, reformas, projetos e regularizações com confiança técnica.",
+    "publico_prioritario": "Empresas, indústrias, lojas, comércios e clientes corporativos.",
+    "publico_secundario": "Pessoas físicas que precisam construir, reformar, regularizar imóvel ou viabilizar construção financiada.",
+    "posicionamento": "Engenharia para empresas, obras e reformas com sede em São Luís e atuação no Maranhão, Pará e Piauí.",
+    "tom_de_voz": "Técnico, confiável, direto, institucional e seguro.",
+    "regra_webresponsiva": "Todo o site deve ser planejado e construído como webresponsivo desde o início. Cada seção precisa ter comportamento claro em desktop, tablet e mobile, sem depender de ajustes improvisados no final.",
+    "observacoes_estrategicas": [
+      "O foco principal deve ser CNPJ, empresas, lojas e clientes industriais.",
+      "Construções financiadas entram como frente secundária, mas importante.",
+      "Obras públicas podem aparecer como prova de experiência, não como oferta principal de venda direta.",
+      "O design system de marca foi localizado e copiado para assetx/design-system; o site deve seguir essa direção visual, com vermelho como acento e base técnica em branco, neve, grafite e azul-aço."
+    ]
+  },
+  "responsividade": {
+    "regra_principal": "Construir o site webresponsivo desde o planejamento. Cada seção deve ter comportamento definido em desktop, tablet e mobile.",
+    "breakpoints_recomendados": {
+      "mobile": "até 767px",
+      "tablet": "768px a 1023px",
+      "desktop": "1024px acima",
+      "desktop_amplo": "1440px acima"
+    },
+    "regras": [
+      "Mobile deve ser tratado como experiência principal de conversão.",
+      "Cards e grids devem virar coluna única no celular.",
+      "Botões devem ter área confortável de toque.",
+      "Menus não devem depender de hover.",
+      "Vídeos devem ter fallback estático ou uso controlado no mobile.",
+      "Nenhum texto essencial deve ficar preso dentro de imagem.",
+      "WhatsApp deve estar sempre fácil de acessar em telas pequenas."
+    ]
+  },
+  "design_system": {
+    "fonte_original": "/Users/hil/Library/Application Support/Open Design/namespaces/release-stable/data/projects/brand-npg-engenharia-bc33f7",
+    "copia_local": "assetx/design-system",
+    "documento_de_direcao": "assetx/DIRECAO_DESIGN_SYSTEM_SITE.md",
+    "logo_oficial": {
+      "marca_principal_atual_svg": "assetx/design-system/assets/npg-logo-red.svg",
+      "marca_principal_atual_png": "assetx/design-system/assets/npg-logo-red.png",
+      "referencia_logo_completo": "assetx/referencia-logo-completo-com-descritor-cinza.png",
+      "orientacao": "Não incorporar automaticamente o descritor no arquivo principal da marca. Tratar como regra de uso: em alguns contextos usa-se apenas NPG; em outros, NPG com o descritor ENGENHARIA E CONSTRUÇÕES em cinza.",
+      "regra_de_uso": {
+        "versao_reduzida_npg": "Usar apenas NPG em favicon, avatar pequeno, indicadores, marca d'água, loader, ícones de sistema e espaços onde o descritor ficaria ilegível.",
+        "versao_completa_com_descritor": "Usar NPG + ENGENHARIA E CONSTRUÇÕES em cinza no header desktop quando houver espaço, rodapé, hero institucional, propostas, materiais comerciais e áreas de maior leitura de marca.",
+        "cor_do_descritor": "Cinza técnico/grafite, não vermelho. Referência visual: assetx/referencia-logo-completo-com-descritor-cinza.png.",
+        "restricoes": "Não redesenhar, contornar, distorcer ou aplicar gradiente. Se for necessário criar SVG completo, deve ser feito como variação controlada da marca, mantendo NPG vermelho e descritor cinza."
+      }
+    },
+    "paleta": {
+      "branco": "#ffffff",
+      "neve": "#f7f8fa",
+      "grafite": "#111217",
+      "vermelho_npg": "#fb0007",
+      "azul_aco": "#19324a",
+      "prata_frio": "#d9dee7",
+      "vinho_profundo": "#750006",
+      "areia_suave": "#d7c8a6"
+    },
+    "proporcao_visual": {
+      "branco_neutros": "60%",
+      "grafite": "25%",
+      "vermelho": "10%",
+      "apoios": "5%"
+    },
+    "tipografia": {
+      "display": "IBM Plex Sans Condensed 700/800",
+      "texto_ui": "IBM Plex Sans 400/500/600/700",
+      "fontes_locais": "assetx/design-system/fonts"
+    },
+    "regras_visuais": [
+      "Usar vermelho como ponto de energia e conversão, não como cor dominante.",
+      "Usar branco e neve como base para deixar o site técnico, limpo e confiável.",
+      "Usar grafite para contraste, títulos fortes, hero e rodapé.",
+      "Usar azul-aço em tags técnicas, categorias, localização e microinformações.",
+      "Manter bordas de 1px, raio de 8px, grid de 8px e sombras mínimas.",
+      "Usar cortes diagonais discretos como gesto visual, sem poluir a interface.",
+      "Valorizar fotos reais, obras e cenas técnicas como principal força visual."
+    ],
+    "aplicacao_no_site": {
+      "header": "Fundo branco, marca completa quando houver espaço, versão NPG reduzida em mobile/indicadores, menu em grafite, botão principal vermelho e borda inferior prata.",
+      "hero": "Imagem técnica com overlay grafite, H1 condensado, CTA vermelho e tags de atuação regional.",
+      "solucoes": "Cards brancos ou neve, borda prata, imagem 4:3, categoria azul-aço e CTA discreto.",
+      "portfolio": "Grid de cases com fotos reais, contexto técnico e estrutura de desafio, solução e resultado.",
+      "clientes": "Segmentos atendidos e depoimentos reais em cards sóbrios, com detalhe vermelho discreto.",
+      "artigos": "Grid 16:9 com thumbnails técnicas, tags azul-aço e títulos objetivos.",
+      "contato": "Formulário simples, WhatsApp como CTA principal, imagem 4:5 de atendimento técnico.",
+      "rodape": "Fundo grafite, contatos, sede, área de atendimento e CTA final."
+    }
+  },
+  "contatos": {
+    "whatsapp": {
+      "nome": "Natanael Gomes",
+      "telefone": "+55 99 98401-1330",
+      "url": "https://wa.me/5599984011330"
+    },
+    "instagram": {
+      "usuario": "@npg_engenharia",
+      "url": "https://www.instagram.com/npg_engenharia/"
+    },
+    "email_planejado": {
+      "endereco": "contato@npgengenharia.com",
+      "url": "mailto:contato@npgengenharia.com",
+      "status": "E-mail corporativo planejado, ainda precisa ser criado/configurado."
+    },
+    "localizacao": {
+      "sede": "São Luís/MA",
+      "atendimento": "Maranhão, Pará e Piauí"
+    }
+  },
+  "assets": {
+    "pasta_organizada": "assetx/site-imagens-mapeadas",
+    "auditoria": "assetx/MAPEAMENTO_E_AUDITORIA_IMAGENS_SITE.md",
+    "plano_fotos_video_design": "assetx/PLANO_FOTOS_VIDEO_DESIGN.md",
+    "plano_completo_site": "assetx/PLANO_COMPLETO_SITE_NPG.md",
+    "plano_site_modular_final": "assetx/PLANO_SITE_MODULAR_FINAL_NPG.json",
+    "checklist_identidade_icones_fontes": "assetx/CHECKLIST_IDENTIDADE_ICONES_FONTES_NPG.md",
+    "pendencias_apresentacao_cliente": "assetx/APRESENTACAO_PENDENCIAS_CLIENTE.md",
+    "icones_sociais_svg": {
+      "whatsapp": "assetx/icons/tabler/brand-whatsapp.svg",
+      "instagram": "assetx/icons/tabler/brand-instagram.svg",
+      "observacao": "Ícones outline do Tabler com currentColor para controle de cor via CSS."
+    },
+    "referencia_logo_completo": "assetx/referencia-logo-completo-com-descritor-cinza.png",
+    "imagem_contato": {
+      "status": "Gerada e mapeada",
+      "arquivo": "assetx/site-imagens-mapeadas/12-contato-atendimento-tecnico-4x5.png",
+      "aspecto": "4:5",
+      "prompt": "Fotografia realista vertical de atendimento técnico em engenharia em um lugar comum do Nordeste do Brasil, com o Homem da referência conversando com cliente empresarial em uma obra ou escritório técnico, planta aberta sobre mesa ou tablet, postura consultiva e profissional, clima de confiança e solução, qualidade de câmera DSLR profissional, ângulo lateral como cena observada, iluminação cinematográfica suave com sombras bonitas, sem logos, sem texto, sem pessoas olhando diretamente para a câmera, cores neutras de concreto, aço, branco, grafite e azul discreto, aspect ratio 4:5.",
+      "referencia_necessaria": "Adicionar foto do Engenheiro Natanael Gomes como referência do Homem da referência."
+    },
+    "video_fundo": {
+      "status": "Movido, renomeado e mapeado",
+      "arquivo": "assetx/videos/video-fundo-institucional-npg-web.mp4",
+      "poster": "assetx/videos/video-fundo-institucional-npg-poster.jpg",
+      "arquivo_original": "assetx/videos/video-fundo-institucional-npg-1m43s.mp4",
+      "duracao": "1m43s",
+      "duracao_tecnica_segundos": 103.466667,
+      "tamanho_aproximado": "30 MB",
+      "resolucao": "1920x1080",
+      "codec": "H.264",
+      "fps": 30,
+      "uso": "Vídeo institucional de fundo/apoio visual, com aplicação sutil, overlay neutro, sem áudio e fallback estático no mobile."
+    }
+  },
+  "header": {
+    "logo": {
+      "texto": "NPG Engenharia & Construções",
+      "destino": "#inicio",
+      "uso_desktop": "Preferir versão completa NPG + ENGENHARIA E CONSTRUÇÕES em cinza quando houver espaço.",
+      "uso_mobile": "Preferir versão reduzida NPG quando a versão completa comprometer leitura, altura ou respiro.",
+      "uso_favicon_indicadores": "Usar apenas NPG."
+    },
+    "menu": [
+      {
+        "label": "Soluções",
+        "destino": "#solucoes"
+      },
+      {
+        "label": "Portfólio",
+        "destino": "#portfolio"
+      },
+      {
+        "label": "Clientes",
+        "destino": "#clientes"
+      },
+      {
+        "label": "Artigos",
+        "destino": "#artigos"
+      },
+      {
+        "label": "Sobre",
+        "destino": "#sobre"
+      }
+    ],
+    "botao_principal": {
+      "texto": "Entre em contato conosco",
+      "destino": "https://wa.me/5599984011330",
+      "tipo": "whatsapp"
+    }
+  },
+  "icones_svg": {
+    "familia_recomendada": "Tabler Icons",
+    "fonte": "https://tabler.io/icons",
+    "arquivos_sociais_copiados": [
+      "assetx/icons/tabler/brand-whatsapp.svg",
+      "assetx/icons/tabler/brand-instagram.svg"
+    ],
+    "motivo": "Família SVG ampla, consistente, com ícones de interface, serviços, construção, localização e marcas como WhatsApp e Instagram.",
+    "regra_visual": "Usar ícones outline, grid 24x24, stroke 2px, cor herdada do componente. Em fundo branco/claro, ícones vermelhos. Em fundo vermelho, ícones brancos. Em fundo grafite, ícones brancos.",
+    "alternativa_para_marcas": {
+      "familia": "Simple Icons",
+      "fonte": "https://github.com/simple-icons/simple-icons",
+      "uso": "Usar apenas se for necessário maior fidelidade aos símbolos oficiais de WhatsApp e Instagram."
+    },
+    "nao_misturar": [
+      "Não misturar outline com filled na mesma seção.",
+      "Não usar ícones multicoloridos sem necessidade.",
+      "Não usar bibliotecas diferentes para ícones de interface sem uma razão clara."
+    ]
+  },
+  "secoes": [
+    {
+      "id": "inicio",
+      "tipo": "hero",
+      "headline": "Engenharia para empresas, obras e reformas no Maranhão, Pará e Piauí",
+      "subtitulo": "Com sede em São Luís, a NPG Engenharia atua em projetos, execuções, reformas e regularizações com precisão técnica, qualidade e confiança.",
+      "texto": "Da avaliação inicial à entrega da obra, unimos experiência de mercado, acompanhamento técnico e parceria para reduzir riscos e garantir mais segurança em cada etapa.",
+      "botoes": [
+        {
+          "texto": "Solicitar avaliação técnica",
+          "destino": "https://wa.me/5599984011330"
+        },
+        {
+          "texto": "Ver soluções para empresas",
+          "destino": "#solucoes"
+        }
+      ],
+      "imagem": {
+        "arquivo": "assetx/site-imagens-mapeadas/01-hero-abertura-engenheiro-obra-16x9.png",
+        "aspecto": "16:9",
+        "uso": "Imagem principal de abertura com overlay neutro para leitura do texto."
+      }
+    },
+    {
+      "id": "autoridade_rapida",
+      "tipo": "barra_de_confianca",
+      "titulo": "Experiência e atuação regional",
+      "objetivo": "Reforçar autoridade logo após a primeira dobra, antes da apresentação dos serviços.",
+      "itens": [
+        {
+          "destaque": "Desde 2010",
+          "texto": "Experiência no mercado de engenharia e construção."
+        },
+        {
+          "destaque": "Pequeno, médio e grande porte",
+          "texto": "Obras e demandas técnicas em diferentes escalas."
+        },
+        {
+          "destaque": "Sede em São Luís",
+          "texto": "Base operacional no Maranhão."
+        },
+        {
+          "destaque": "MA, PA e PI",
+          "texto": "Atendimento no Maranhão, Pará e Piauí."
+        }
+      ],
+      "responsivo": "Desktop em linha horizontal; mobile em grid 2x2 ou lista compacta."
+    },
+    {
+      "id": "solucoes",
+      "tipo": "servicos",
+      "titulo": "Soluções de engenharia para empresas e obras de responsabilidade",
+      "subtitulo": "Atendimento técnico para negócios que precisam construir, reformar, regularizar ou executar com segurança.",
+      "texto": "A NPG atende demandas de pequeno, médio e grande porte, com foco em empresas, indústrias, lojas e clientes que precisam de uma engenharia presente, organizada e confiável.",
+      "layout_visual": "Grid fixo de cards, sem carrossel. Imagens em 4:3.",
+      "itens": [
+        {
+          "titulo": "Execução de obras",
+          "texto": "Planejamento e acompanhamento técnico para obras comerciais, industriais, residenciais e corporativas.",
+          "imagem_recomendada": "assetx/imagem2.png ou assetx/imagem3.png"
+        },
+        {
+          "titulo": "Reformas comerciais, industriais e institucionais",
+          "texto": "Reformas, adequações e melhorias em ambientes empresariais, com foco em qualidade, prazo e segurança.",
+          "imagem_recomendada": "assetx/imagem5.png"
+        },
+        {
+          "titulo": "Projetos estruturais e complementares",
+          "texto": "Projetos técnicos para orientar a execução correta da obra e evitar improvisos durante o processo.",
+          "imagem_recomendada": "assetx/site-imagens-mapeadas/04-solucoes-projetos-estruturais-complementares-4x3.png"
+        },
+        {
+          "titulo": "Regularização de imóveis",
+          "texto": "Apoio técnico para empresas e clientes que precisam regularizar imóveis, projetos ou situações construtivas.",
+          "imagem_recomendada": "assetx/site-imagens-mapeadas/05-solucoes-regularizacao-imoveis-4x3.png"
+        },
+        {
+          "titulo": "Construções financiadas",
+          "texto": "Atuação em processos de aquisição de terreno e construção por meio de crédito imobiliário.",
+          "imagem_recomendada": "assetx/site-imagens-mapeadas/06-solucoes-construcoes-financiadas-4x3.png"
+        }
+      ],
+      "botao": {
+        "texto": "Falar com a engenharia",
+        "destino": "https://wa.me/5599984011330"
+      }
+    },
+    {
+      "id": "diferenciais",
+      "tipo": "autoridade",
+      "titulo": "Por que empresas escolhem a NPG",
+      "subtitulo": "Experiência, precisão técnica e parceria para transformar obras em decisões mais seguras.",
+      "texto": "A NPG Engenharia reúne know-how, obras executadas em diferentes portes e atuação regional para atender empresas que não podem correr riscos com improviso, atraso ou baixa qualidade.",
+      "itens": [
+        "Experiência no mercado de engenharia e construção",
+        "Obras de pequeno, médio e grande porte executadas",
+        "Atendimento a empresas, indústrias, lojas e clientes corporativos",
+        "Sede em São Luís e atuação no Maranhão, Pará e Piauí",
+        "Acompanhamento técnico com alta precisão",
+        "Confiança, parceria e compromisso com a qualidade"
+      ],
+      "imagem": {
+        "arquivo": "assetx/site-imagens-mapeadas/02-diferenciais-autoridade-engenheiro-4x5.png",
+        "aspecto": "4:5"
+      },
+      "botao": {
+        "texto": "Conhecer obras realizadas",
+        "destino": "#portfolio"
+      }
+    },
+    {
+      "id": "portfolio",
+      "tipo": "cases",
+      "titulo": "Obras, projetos e execuções realizadas",
+      "subtitulo": "Experiência aplicada em projetos arquitetônicos, reformas, obras comerciais, estruturas metálicas, fachadas e regularizações.",
+      "texto": "Cada obra da NPG representa uma combinação entre planejamento técnico, execução responsável e confiança. O portfólio deve mostrar não apenas imagens, mas o contexto de cada entrega: o que foi feito, qual desafio foi enfrentado e como a engenharia contribuiu para uma obra mais segura, funcional e valorizada.",
+      "layout_visual": "Grid de cases, sem carrossel. Capas em 4:3 usando fotos reais existentes.",
+      "cases": [
+        {
+          "titulo": "Projeto arquitetônico para ponto comercial moderno",
+          "categoria": "Projeto arquitetônico, estrutural e complementares",
+          "imagem_referencia": "assetx/imagem1.jpg e assetx/imagem1(outro angulo).jpg"
+        },
+        {
+          "titulo": "Obra com estrutura metálica em Santa Inês",
+          "categoria": "Projeto e execução de obra",
+          "localizacao": "Santa Inês/MA",
+          "imagem_referencia": "assetx/imagem2.png"
+        },
+        {
+          "titulo": "Obra de almoxarifado em fase final",
+          "categoria": "Execução de obra",
+          "imagem_referencia": "assetx/imagem3.png"
+        },
+        {
+          "titulo": "Projeto de fachada para templo em Barreirinhas",
+          "categoria": "Projeto de fachada",
+          "localizacao": "Barreirinhas/MA",
+          "imagem_referencia": "assetx/imagem4.png"
+        },
+        {
+          "titulo": "Reforma de unidade institucional em Santa Rita",
+          "categoria": "Reforma e adequação",
+          "localizacao": "Santa Rita/MA",
+          "imagem_referencia": "assetx/imagem5.png"
+        }
+      ],
+      "botao": {
+        "texto": "Solicitar avaliação para minha obra",
+        "destino": "https://wa.me/5599984011330"
+      }
+    },
+    {
+      "id": "clientes",
+      "tipo": "prova_social",
+      "titulo": "Clientes e segmentos atendidos",
+      "subtitulo": "Atuação junto a empresas, indústrias, lojas e clientes corporativos em diferentes regiões.",
+      "texto": "A NPG atende negócios que precisam de obras, reformas, projetos e regularizações com responsabilidade técnica. A experiência em diferentes portes de obra permite atender desde demandas pontuais até projetos mais complexos.",
+      "segmentos": [
+        "Empresas e lojas",
+        "Indústrias",
+        "Comércios",
+        "Clientes corporativos",
+        "Obras comerciais",
+        "Unidades institucionais"
+      ],
+      "imagem_apoio": {
+        "arquivo": "assetx/site-imagens-mapeadas/07-clientes-segmento-industrial-galpao-16x9.png",
+        "aspecto": "16:9",
+        "uso": "Apoio visual para segmento industrial ou faixa visual da seção."
+      },
+      "depoimentos": {
+        "status": "Coletar depoimentos reais antes da publicação final.",
+        "titulo": "O que clientes dizem sobre a NPG",
+        "card_modelo": {
+          "texto": "Precisávamos de uma engenharia que entendesse prazo, projeto e execução com responsabilidade. A NPG nos atendeu com clareza técnica e acompanhamento próximo do início ao fim.",
+          "autor": "Nome do cliente",
+          "cargo_ou_segmento": "Empresa / segmento"
+        }
+      },
+      "botao": {
+        "texto": "Quero falar com a NPG",
+        "destino": "https://wa.me/5599984011330"
+      }
+    },
+    {
+      "id": "sobre",
+      "tipo": "institucional",
+      "titulo": "Sobre a NPG Engenharia",
+      "subtitulo": "Uma empresa de engenharia construída sobre experiência, confiança e responsabilidade técnica.",
+      "texto": "Nascida da experiência prática em engenharia e construção, a NPG foi criada com o propósito de entregar obras com acompanhamento próximo, qualidade e compromisso com a confiança do cliente. Ao longo de sua trajetória, consolidou atuação em projetos, reformas, regularizações e execuções de pequeno, médio e grande porte, atendendo empresas e clientes em São Luís, no Maranhão, Pará e Piauí.",
+      "imagem": {
+        "arquivo": "assetx/site-imagens-mapeadas/03-sobre-engenheiro-natanael-4x5.png",
+        "aspecto": "4:5",
+        "observacao": "Validar aprovação do Engenheiro Natanael Gomes antes de publicação."
+      },
+      "botao": {
+        "texto": "Falar com nossa equipe",
+        "destino": "https://wa.me/5599984011330"
+      }
+    },
+    {
+      "id": "artigos",
+      "tipo": "conteudo_tecnico",
+      "titulo": "Conteúdos técnicos para obras mais seguras",
+      "subtitulo": "Informação para empresas que querem tomar melhores decisões antes de construir, reformar ou regularizar.",
+      "texto": "Os artigos devem reforçar autoridade e ajudar o cliente a entender riscos, etapas e cuidados técnicos antes de iniciar uma obra.",
+      "layout_visual": "Grid de artigos, sem carrossel. Thumbnails em 16:9.",
+      "artigos": [
+        {
+          "titulo": "Como evitar problemas em reformas comerciais",
+          "objetivo": "Atrair empresas que precisam reformar loja, escritório ou ponto comercial.",
+          "imagem": "assetx/site-imagens-mapeadas/08-artigos-reforma-comercial-16x9.png"
+        },
+        {
+          "titulo": "Por que sua empresa precisa de acompanhamento técnico em obras",
+          "objetivo": "Mostrar o valor da engenharia além da execução.",
+          "imagem": "assetx/site-imagens-mapeadas/09-artigos-acompanhamento-tecnico-16x9.png"
+        },
+        {
+          "titulo": "Regularização de imóveis comerciais: quando sua empresa precisa?",
+          "objetivo": "Gerar demanda para regularização.",
+          "imagem": "assetx/site-imagens-mapeadas/10-artigos-regularizacao-imoveis-comerciais-16x9.png"
+        },
+        {
+          "titulo": "Projeto estrutural: por que ele reduz riscos na obra",
+          "objetivo": "Educar o cliente sobre segurança e planejamento.",
+          "imagem": "assetx/site-imagens-mapeadas/11-artigos-projeto-estrutural-16x9.png"
+        }
+      ],
+      "botao": {
+        "texto": "Ver artigos",
+        "destino": "#artigos"
+      }
+    },
+    {
+      "id": "perguntas_frequentes",
+      "tipo": "faq",
+      "titulo": "Perguntas frequentes",
+      "subtitulo": "Respostas rápidas para empresas que estão avaliando uma obra, reforma, projeto ou regularização.",
+      "objetivo": "Reduzir dúvidas antes do contato e aumentar conversão.",
+      "perguntas": [
+        {
+          "pergunta": "A NPG atende apenas São Luís?",
+          "resposta": "A sede fica em São Luís, mas o atendimento se estende ao Maranhão, Pará e Piauí."
+        },
+        {
+          "pergunta": "A NPG faz projetos e também executa obras?",
+          "resposta": "Sim. A atuação envolve projetos, execuções, reformas, regularizações e acompanhamento técnico, conforme a demanda."
+        },
+        {
+          "pergunta": "A NPG atende empresas e pessoas físicas?",
+          "resposta": "Sim. O foco principal do site é o atendimento a empresas, mas também há demandas para pessoas físicas, como construção, reforma, regularização e construção financiada."
+        },
+        {
+          "pergunta": "Como funciona a primeira avaliação técnica?",
+          "resposta": "O cliente envia a demanda, localização e tipo de necessidade. A NPG entende o cenário e indica o melhor caminho técnico para orçamento, projeto, visita ou regularização."
+        },
+        {
+          "pergunta": "A NPG trabalha com regularização de imóveis?",
+          "resposta": "Sim. Regularização de imóveis é uma das frentes de atuação da empresa."
+        },
+        {
+          "pergunta": "É possível solicitar atendimento pelo WhatsApp?",
+          "resposta": "Sim. O WhatsApp é a principal ação de contato do site."
+        }
+      ],
+      "responsivo": "Desktop em acordeão amplo; mobile em coluna única com áreas de toque confortáveis."
+    },
+    {
+      "id": "contato",
+      "tipo": "conversao",
+      "titulo": "Solicite uma avaliação técnica",
+      "subtitulo": "Fale com a NPG Engenharia sobre sua obra, reforma, projeto ou regularização.",
+      "texto": "Atendemos empresas e clientes no Maranhão, Pará e Piauí a partir da nossa sede em São Luís. Envie sua demanda e nossa equipe irá entender o cenário para indicar o melhor caminho técnico.",
+      "campos_formulario": [
+        "Nome",
+        "Empresa",
+        "Telefone ou WhatsApp",
+        "Cidade e estado",
+        "Tipo de demanda",
+        "Mensagem"
+      ],
+      "imagem": {
+        "status": "Gerada e mapeada",
+        "arquivo": "assetx/site-imagens-mapeadas/12-contato-atendimento-tecnico-4x5.png",
+        "aspecto": "4:5",
+        "uso": "Imagem lateral de atendimento técnico."
+      },
+      "botoes": [
+        {
+          "texto": "Enviar mensagem pelo WhatsApp",
+          "destino": "https://wa.me/5599984011330"
+        },
+        {
+          "texto": "Enviar solicitação",
+          "destino": "formulario"
+        }
+      ]
+    }
+  ],
+  "rodape": {
+    "marca": "NPG Engenharia & Construções",
+    "descricao": "Engenharia para empresas, obras, reformas, projetos e regularizações, com sede em São Luís e atuação no Maranhão, Pará e Piauí.",
+    "contatos": {
+      "whatsapp": {
+        "label": "+55 99 98401-1330",
+        "destino": "https://wa.me/5599984011330"
+      },
+      "email": {
+        "label": "contato@npgengenharia.com",
+        "destino": "mailto:contato@npgengenharia.com"
+      },
+      "instagram": {
+        "label": "@npg_engenharia",
+        "destino": "https://www.instagram.com/npg_engenharia/"
+      }
+    },
+    "localizacao": {
+      "sede": "São Luís/MA",
+      "atendimento": "Maranhão, Pará e Piauí"
+    },
+    "links": [
+      "Início",
+      "Soluções",
+      "Portfólio",
+      "Clientes",
+      "Artigos",
+      "Perguntas frequentes",
+      "Sobre",
+      "Contato"
+    ],
+    "cta": {
+      "texto": "Solicitar avaliação técnica",
+      "destino": "https://wa.me/5599984011330"
+    },
+    "copyright": "© 2026 NPG Engenharia & Construções. Todos os direitos reservados."
+  },
+  "video_persistente": {
+    "status": "Asset disponível",
+    "arquivo": "assetx/videos/video-fundo-institucional-npg-web.mp4",
+    "poster": "assetx/videos/video-fundo-institucional-npg-poster.jpg",
+    "arquivo_original": "assetx/videos/video-fundo-institucional-npg-1m43s.mp4",
+    "duracao": "1m43s",
+    "resolucao": "1920x1080",
+    "ideia": "Vídeo persistente ou bloco visual de fundo como overlay sem cor.",
+    "direcao": "Usar o vídeo em 16:9 com aplicação sutil, baixa opacidade ou overlay grafite, sem áudio e com fallback estático no mobile. A duração original de 1m43s será mantida."
+  },
+  "pendencias": [
+    "Validar imagens com o Engenheiro Natanael Gomes antes de publicação.",
+    "Coletar depoimentos reais de clientes.",
+    "Coletar logos autorizados, caso a seção de clientes use marcas.",
+    "Validar aplicação do logo oficial e dos tokens do design system na etapa de construção do site.",
+    "Criar/configurar o e-mail contato@npgengenharia.com.",
+    "Validar no layout final se o vídeo ficará persistente no fundo ou concentrado no hero/bloco institucional."
+  ]
+}

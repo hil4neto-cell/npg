@@ -1,0 +1,129 @@
+{
+  "projeto": {
+    "cliente": "NPG Engenharia & Construções",
+    "modelo": "Site institucional modular multipáginas",
+    "objetivo": "Atrair empresas e clientes corporativos que precisam de engenharia, obras, reformas, projetos e regularizações com confiança técnica.",
+    "publico_prioritario": "Empresas, indústrias, lojas, comércios, unidades institucionais e clientes corporativos.",
+    "publico_secundario": "Pessoas físicas que precisam construir, reformar, regularizar imóvel ou viabilizar construção financiada.",
+    "sede": "São Luís/MA",
+    "atendimento": "Maranhão, Pará e Piauí",
+    "tom": "Técnico, confiável, direto, institucional e seguro.",
+    "regra_webresponsiva": "Todo o site deve funcionar muito bem em desktop, tablet e mobile. Mobile é prioridade de conversão."
+  },
+  "marca": {
+    "logo_base": "SVG vermelho da NPG",
+    "arquivo": "public/assets/logos/npg-logo-red.svg",
+    "regra_descritor": "ENGENHARIA E CONSTRUÇÕES deve ficar abaixo da marca, em cinza, sem exceder o comprimento visual do NPG.",
+    "uso_reduzido": "Usar apenas NPG em favicon, indicadores, marca d'água, loader e header mobile quando necessário.",
+    "uso_completo": "Usar NPG + ENGENHARIA E CONSTRUÇÕES em header desktop, rodapé e contextos institucionais com largura suficiente."
+  },
+  "icones": {
+    "familia": "Tabler Icons",
+    "estilo": "SVG outline sóbrio, sem caixa, sem contorno e sem fundo decorativo.",
+    "cor_em_fundo_claro": "Vermelho NPG",
+    "cor_em_fundo_vermelho_ou_grafite": "Branco",
+    "sociais_copiados": [
+      "assetx/icons/tabler/brand-whatsapp.svg",
+      "assetx/icons/tabler/brand-instagram.svg"
+    ]
+  },
+  "video": {
+    "arquivo": "public/assets/videos/video-fundo-institucional-npg-web.mp4",
+    "poster": "public/assets/videos/video-fundo-institucional-npg-poster.jpg",
+    "arquivo_original": "assetx/videos/video-fundo-institucional-npg-1m43s.mp4",
+    "uso": "Home e heros internos como camada de fundo institucional.",
+    "tratamento_visual": "Dessaturado, com contraste controlado e película branca translúcida. O vídeo deve reforçar o acabamento premium sem competir com o texto.",
+    "mobile": "Usar com menor presença visual e fallback visual quando necessário."
+  },
+  "rotas": [
+    {
+      "path": "/",
+      "nome": "Início",
+      "funcao": "Apresentar a NPG de forma forte e rápida, com vídeo, autoridade, chamadas para soluções, portfólio e contato.",
+      "secoes": [
+        "Hero com vídeo institucional",
+        "Barra de autoridade",
+        "Resumo de soluções",
+        "Destaques de portfólio",
+        "Chamada para avaliação técnica"
+      ]
+    },
+    {
+      "path": "/solucoes",
+      "nome": "Soluções",
+      "funcao": "Explicar os serviços da NPG para empresas que precisam construir, reformar, regularizar ou executar com segurança.",
+      "secoes": [
+        "Hero da página",
+        "Grid completo de serviços",
+        "Diferenciais técnicos",
+        "CTA para avaliação"
+      ]
+    },
+    {
+      "path": "/portfolio",
+      "nome": "Portfólio",
+      "funcao": "Mostrar obras, projetos e reformas realizadas como prova concreta de experiência.",
+      "secoes": [
+        "Hero do portfólio",
+        "Grid de cases",
+        "CTA para nova obra"
+      ]
+    },
+    {
+      "path": "/clientes",
+      "nome": "Clientes",
+      "funcao": "Fazer empresas se reconhecerem nos segmentos atendidos pela NPG.",
+      "secoes": [
+        "Hero de clientes",
+        "Segmentos atendidos",
+        "Imagem de apoio corporativo",
+        "CTA para demanda empresarial"
+      ]
+    },
+    {
+      "path": "/artigos",
+      "nome": "Artigos",
+      "funcao": "Mostrar autoridade técnica com conteúdos sobre reformas, regularização, acompanhamento de obra e projeto estrutural.",
+      "interacao": "Ao passar o mouse sobre cada artigo no desktop, aparecem tópicos do conteúdo. No mobile, os tópicos ficam visíveis.",
+      "secoes": [
+        "Hero de artigos",
+        "Grid de artigos com tópicos no hover"
+      ]
+    },
+    {
+      "path": "/sobre",
+      "nome": "Sobre",
+      "funcao": "Apresentar a NPG, sua atuação regional e o Engenheiro Natanael Gomes.",
+      "secoes": [
+        "Hero institucional",
+        "Texto sobre a NPG",
+        "Foto institucional",
+        "Barra de autoridade"
+      ]
+    },
+    {
+      "path": "/contato",
+      "nome": "Contato",
+      "funcao": "Converter interesse em conversa direta por WhatsApp ou formulário.",
+      "secoes": [
+        "Hero de contato",
+        "WhatsApp e canais",
+        "Formulário de solicitação",
+        "Perguntas frequentes"
+      ]
+    }
+  ],
+  "pendencias_internas": {
+    "observacao": "Esses pontos não aparecem como texto de site. Servem apenas para conduzir a próxima etapa após aprovação.",
+    "itens": [
+      "Validar história institucional.",
+      "Coletar depoimentos reais.",
+      "Coletar logos autorizados.",
+      "Confirmar CNPJ/CREA.",
+      "Configurar contato@npgengenharia.com.",
+      "Finalizar SEO local e dados estruturados.",
+      "Otimizar vídeo e imagens para publicação."
+    ]
+  },
+  "localhost": "http://127.0.0.1:5173/"
+}
